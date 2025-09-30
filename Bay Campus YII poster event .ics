@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:GMT Standard Time
+BEGIN:STANDARD
+DTSTART:16011028T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZOFFSETFROM:+0100
+TZOFFSETTO:-0000
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:16010325T010000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZOFFSETFROM:-0000
+TZOFFSETTO:+0100
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:The YII Poster Fair will be held on Wednesday 29th October in Engineering Centra
+	l B001 from 1pm until around 3pm. \n\nPoster-presenters to arrive at 12.30
+	 or as promptly as possible at the close of lectures. \n\nThe agenda for t
+	he event is: \n13.00 Opening of the quiet access slot\n13.30 General openi
+	ng to all visitors and welcome note\n14.45 Awards sponsored by the South W
+	ales Institute of Engineers Educational Trust. \n15.00 Closure\n\nClosure 
+	time may be adjusted for footfall through the event. 
+DTEND;TZID="GMT Standard Time":20251029T153000
+DTSTAMP:20250930T114749Z
+DTSTART;TZID="GMT Standard Time":20251029T130000
+LOCATION:EC-B001 (Bay)
+SUMMARY;LANGUAGE=en-gb:Bay Campus YII poster event 
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
